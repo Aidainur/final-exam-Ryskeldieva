@@ -15,3 +15,10 @@
 - Each level tells people what to do, for example wear a mask.
 - Each district shows its average, and the worst one is marked.
 - The newest reports are shown first.
+
+## AI log
+1. "Solve this exam task and explain what I need to do."
+2. "Make the design professional and high quality."
+3. "Give me PowerShell commands to publish it."
+
+AI mistake: the first design was too plain, so I asked to improve it.
