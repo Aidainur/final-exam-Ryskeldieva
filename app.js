@@ -1,6 +1,6 @@
-// Put your own values here. Use ONLY the publishable (anon) key.
-const SUPABASE_URL = "https://YOUR-PROJECT.supabase.co";
-const SUPABASE_KEY = "YOUR-PUBLISHABLE-KEY";
+﻿// Put your own values here. Use ONLY the publishable (anon) key.
+const SUPABASE_URL = "https://wztrkubclwfmwfymxosc.supabase.co";
+const SUPABASE_KEY = "sb_publishable_-h1P80mKGz0J958Z1J3KNQ_pqc93B2C";
 
 const $ = (id) => document.getElementById(id);
 let db;
